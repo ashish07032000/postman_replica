@@ -1,0 +1,3 @@
+@echo off
+echo Starting API Tester Desktop...
+npm start
